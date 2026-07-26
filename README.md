@@ -25,10 +25,14 @@ HTML / CSS / JavaScript だけで作った、依存パッケージなしのス�
 | `public/script.js` | 計測ロジック |
 | `wrangler.toml` | Cloudflare へのデプロイ設定 |
 
+## 公開URL
+
+https://stopwatch-clz.pages.dev
+
 ## デプロイ
 
-Cloudflare Workers（静的アセット）で公開しています。
+Cloudflare Pages で公開しています。更新するには:
 
 ```bash
-npx wrangler deploy
+npx wrangler pages deploy public --project-name stopwatch --branch main
 ```
